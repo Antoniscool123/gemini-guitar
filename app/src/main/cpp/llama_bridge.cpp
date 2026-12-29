@@ -246,7 +246,7 @@ Java_com_aiguitarcoach_ai_NativeLlamaBridge_nativeLoadModel(
 
     llama_model_params mparams = llama_model_default_params();
     mparams.n_gpu_layers = 0;
-    mparams.use_mmap = true;
+    //mparams.use_mmap = true;
 
 #if defined(GUITAR_HAVE_MODEL_LOAD_NEW)
     llama_model* model = llama_model_load_from_file(path.c_str(), mparams);
