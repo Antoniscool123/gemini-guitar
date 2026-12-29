@@ -106,8 +106,7 @@ private fun parseBlocks(raw: String): List<MdBlock> {
     for (line in lines) {
         if (line.trim().startsWith("```")) {
             if (inCode) {
-                out += MdBlock.Code(codeBuf.joinToString("
-"))
+                out += MdBlock.Code(codeBuf.joinToString("\n"))
                 codeBuf.clear()
                 inCode = false
             } else {
@@ -128,8 +127,7 @@ private fun parseBlocks(raw: String): List<MdBlock> {
         }
     }
     if (inCode && codeBuf.isNotEmpty()) {
-        out += MdBlock.Code(codeBuf.joinToString("
-"))
+        out += MdBlock.Code(codeBuf.joinToString("\n"))
     }
     return out
 }
