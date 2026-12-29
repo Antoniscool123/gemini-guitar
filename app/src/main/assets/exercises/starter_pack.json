@@ -1,0 +1,852 @@
+[
+  {
+    "id": "spider_warmup",
+    "title": "Kromatisk Spider Warm-Up",
+    "category": "Speed Drills",
+    "difficulty": 1,
+    "tuning": "Standard",
+    "startBpm": 60,
+    "targetBpm": 110,
+    "timeSignature": "4/4",
+    "notes": [
+      {
+        "beat": 0.0,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 5,
+        "finger": 1
+      },
+      {
+        "beat": 0.5,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 6,
+        "finger": 2
+      },
+      {
+        "beat": 1.0,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 7,
+        "finger": 3
+      },
+      {
+        "beat": 1.5,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 8,
+        "finger": 4
+      },
+      {
+        "beat": 2.0,
+        "duration": 0.5,
+        "string": 5,
+        "fret": 5,
+        "finger": 1
+      },
+      {
+        "beat": 2.5,
+        "duration": 0.5,
+        "string": 5,
+        "fret": 6,
+        "finger": 2
+      },
+      {
+        "beat": 3.0,
+        "duration": 0.5,
+        "string": 5,
+        "fret": 7,
+        "finger": 3
+      },
+      {
+        "beat": 3.5,
+        "duration": 0.5,
+        "string": 5,
+        "fret": 8,
+        "finger": 4
+      },
+      {
+        "beat": 4.0,
+        "duration": 0.5,
+        "string": 4,
+        "fret": 5,
+        "finger": 1
+      },
+      {
+        "beat": 4.5,
+        "duration": 0.5,
+        "string": 4,
+        "fret": 6,
+        "finger": 2
+      },
+      {
+        "beat": 5.0,
+        "duration": 0.5,
+        "string": 4,
+        "fret": 7,
+        "finger": 3
+      },
+      {
+        "beat": 5.5,
+        "duration": 0.5,
+        "string": 4,
+        "fret": 8,
+        "finger": 4
+      },
+      {
+        "beat": 6.0,
+        "duration": 0.5,
+        "string": 5,
+        "fret": 8,
+        "finger": 4
+      },
+      {
+        "beat": 6.5,
+        "duration": 0.5,
+        "string": 5,
+        "fret": 7,
+        "finger": 3
+      },
+      {
+        "beat": 7.0,
+        "duration": 0.5,
+        "string": 5,
+        "fret": 6,
+        "finger": 2
+      },
+      {
+        "beat": 7.5,
+        "duration": 0.5,
+        "string": 5,
+        "fret": 5,
+        "finger": 1
+      }
+    ]
+  },
+  {
+    "id": "em_pentatonic_run",
+    "title": "E-moll Pentatonisk Løb",
+    "category": "Single-Note",
+    "difficulty": 2,
+    "tuning": "Standard",
+    "startBpm": 65,
+    "targetBpm": 115,
+    "timeSignature": "4/4",
+    "notes": [
+      {
+        "beat": 0.0,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 0,
+        "finger": 0
+      },
+      {
+        "beat": 0.5,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 3,
+        "finger": 3
+      },
+      {
+        "beat": 1.0,
+        "duration": 0.5,
+        "string": 5,
+        "fret": 0,
+        "finger": 0
+      },
+      {
+        "beat": 1.5,
+        "duration": 0.5,
+        "string": 5,
+        "fret": 2,
+        "finger": 2
+      },
+      {
+        "beat": 2.0,
+        "duration": 0.5,
+        "string": 4,
+        "fret": 0,
+        "finger": 0
+      },
+      {
+        "beat": 2.5,
+        "duration": 0.5,
+        "string": 4,
+        "fret": 2,
+        "finger": 2
+      },
+      {
+        "beat": 3.0,
+        "duration": 0.5,
+        "string": 3,
+        "fret": 0,
+        "finger": 0
+      },
+      {
+        "beat": 3.5,
+        "duration": 0.5,
+        "string": 3,
+        "fret": 2,
+        "finger": 2
+      },
+      {
+        "beat": 4.0,
+        "duration": 0.5,
+        "string": 2,
+        "fret": 0,
+        "finger": 0
+      },
+      {
+        "beat": 4.5,
+        "duration": 0.5,
+        "string": 2,
+        "fret": 3,
+        "finger": 3
+      },
+      {
+        "beat": 5.0,
+        "duration": 0.5,
+        "string": 1,
+        "fret": 0,
+        "finger": 0
+      },
+      {
+        "beat": 5.5,
+        "duration": 0.5,
+        "string": 1,
+        "fret": 3,
+        "finger": 3
+      },
+      {
+        "beat": 6.0,
+        "duration": 1.0,
+        "string": 1,
+        "fret": 0,
+        "finger": 0
+      },
+      {
+        "beat": 7.0,
+        "duration": 1.0,
+        "string": 2,
+        "fret": 3,
+        "finger": 3
+      }
+    ]
+  },
+  {
+    "id": "alt_pick_riff",
+    "title": "Single-Note Alternativ-Anslag Riff",
+    "category": "Single-Note",
+    "difficulty": 2,
+    "tuning": "Standard",
+    "startBpm": 70,
+    "targetBpm": 124,
+    "timeSignature": "4/4",
+    "notes": [
+      {
+        "beat": 0.0,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 0,
+        "finger": 0
+      },
+      {
+        "beat": 0.5,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 0,
+        "finger": 0
+      },
+      {
+        "beat": 1.0,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 3,
+        "finger": 3
+      },
+      {
+        "beat": 1.5,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 5,
+        "finger": 1
+      },
+      {
+        "beat": 2.0,
+        "duration": 0.5,
+        "string": 5,
+        "fret": 2,
+        "finger": 1
+      },
+      {
+        "beat": 2.5,
+        "duration": 0.5,
+        "string": 5,
+        "fret": 3,
+        "finger": 2
+      },
+      {
+        "beat": 3.0,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 3,
+        "finger": 3
+      },
+      {
+        "beat": 3.5,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 0,
+        "finger": 0
+      },
+      {
+        "beat": 4.0,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 0,
+        "finger": 0
+      },
+      {
+        "beat": 4.5,
+        "duration": 0.5,
+        "string": 5,
+        "fret": 5,
+        "finger": 3
+      },
+      {
+        "beat": 5.0,
+        "duration": 0.5,
+        "string": 5,
+        "fret": 3,
+        "finger": 1
+      },
+      {
+        "beat": 5.5,
+        "duration": 0.5,
+        "string": 5,
+        "fret": 2,
+        "finger": 1
+      },
+      {
+        "beat": 6.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 3,
+        "finger": 3
+      },
+      {
+        "beat": 7.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 0,
+        "finger": 0
+      }
+    ]
+  },
+  {
+    "id": "power_chord_foundation",
+    "title": "Power Chord Fundament (E5 – G5 – A5)",
+    "category": "Power Chords",
+    "difficulty": 1,
+    "tuning": "Standard",
+    "startBpm": 68,
+    "targetBpm": 120,
+    "timeSignature": "4/4",
+    "notes": [
+      {
+        "beat": 0.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 0,
+        "finger": 0,
+        "label": "E5",
+        "chord": "E5"
+      },
+      {
+        "beat": 1.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 0,
+        "finger": 0,
+        "label": "E5",
+        "chord": "E5"
+      },
+      {
+        "beat": 2.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 3,
+        "finger": 1,
+        "label": "G5",
+        "chord": "G5"
+      },
+      {
+        "beat": 3.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 3,
+        "finger": 1,
+        "label": "G5",
+        "chord": "G5"
+      },
+      {
+        "beat": 4.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 5,
+        "finger": 1,
+        "label": "A5",
+        "chord": "A5"
+      },
+      {
+        "beat": 5.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 5,
+        "finger": 1,
+        "label": "A5",
+        "chord": "A5"
+      },
+      {
+        "beat": 6.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 3,
+        "finger": 1,
+        "label": "G5",
+        "chord": "G5"
+      },
+      {
+        "beat": 7.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 0,
+        "finger": 0,
+        "label": "E5",
+        "chord": "E5"
+      }
+    ]
+  },
+  {
+    "id": "power_chord_fast_shifts",
+    "title": "Hurtige Power Chord Skift (A5 – C5 – D5 – G5)",
+    "category": "Power Chords",
+    "difficulty": 2,
+    "tuning": "Standard",
+    "startBpm": 72,
+    "targetBpm": 132,
+    "timeSignature": "4/4",
+    "notes": [
+      {
+        "beat": 0.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 5,
+        "finger": 1,
+        "label": "A5",
+        "chord": "A5"
+      },
+      {
+        "beat": 1.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 5,
+        "finger": 1,
+        "label": "A5",
+        "chord": "A5"
+      },
+      {
+        "beat": 2.0,
+        "duration": 1.0,
+        "string": 5,
+        "fret": 3,
+        "finger": 1,
+        "label": "C5",
+        "chord": "C5"
+      },
+      {
+        "beat": 3.0,
+        "duration": 1.0,
+        "string": 5,
+        "fret": 3,
+        "finger": 1,
+        "label": "C5",
+        "chord": "C5"
+      },
+      {
+        "beat": 4.0,
+        "duration": 1.0,
+        "string": 5,
+        "fret": 5,
+        "finger": 1,
+        "label": "D5",
+        "chord": "D5"
+      },
+      {
+        "beat": 5.0,
+        "duration": 1.0,
+        "string": 5,
+        "fret": 5,
+        "finger": 1,
+        "label": "D5",
+        "chord": "D5"
+      },
+      {
+        "beat": 6.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 3,
+        "finger": 1,
+        "label": "G5",
+        "chord": "G5"
+      },
+      {
+        "beat": 7.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 3,
+        "finger": 1,
+        "label": "G5",
+        "chord": "G5"
+      }
+    ]
+  },
+  {
+    "id": "palm_mute_chug",
+    "title": "Palm-Muting Chug & Accent",
+    "category": "Rhythm",
+    "difficulty": 2,
+    "tuning": "Drop D",
+    "startBpm": 80,
+    "targetBpm": 138,
+    "timeSignature": "4/4",
+    "notes": [
+      {
+        "beat": 0.0,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 0,
+        "finger": 0,
+        "accent": true,
+        "label": "D5",
+        "chord": "D5"
+      },
+      {
+        "beat": 0.5,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 0,
+        "finger": 0,
+        "palmMute": true
+      },
+      {
+        "beat": 1.0,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 0,
+        "finger": 0,
+        "palmMute": true
+      },
+      {
+        "beat": 1.5,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 3,
+        "finger": 1,
+        "accent": true,
+        "label": "F5",
+        "chord": "F5"
+      },
+      {
+        "beat": 2.0,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 0,
+        "finger": 0,
+        "palmMute": true
+      },
+      {
+        "beat": 2.5,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 0,
+        "finger": 0,
+        "palmMute": true
+      },
+      {
+        "beat": 3.0,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 5,
+        "finger": 1,
+        "accent": true,
+        "label": "G5",
+        "chord": "G5"
+      },
+      {
+        "beat": 3.5,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 0,
+        "finger": 0,
+        "palmMute": true
+      },
+      {
+        "beat": 4.0,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 0,
+        "finger": 0,
+        "accent": true,
+        "label": "D5",
+        "chord": "D5"
+      },
+      {
+        "beat": 4.5,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 0,
+        "finger": 0,
+        "palmMute": true
+      },
+      {
+        "beat": 5.0,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 7,
+        "finger": 3,
+        "accent": true,
+        "label": "A5",
+        "chord": "A5"
+      },
+      {
+        "beat": 5.5,
+        "duration": 0.5,
+        "string": 6,
+        "fret": 5,
+        "finger": 1,
+        "palmMute": true
+      },
+      {
+        "beat": 6.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 3,
+        "finger": 1,
+        "accent": true,
+        "label": "F5",
+        "chord": "F5"
+      },
+      {
+        "beat": 7.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 0,
+        "finger": 0,
+        "accent": true,
+        "label": "D5",
+        "chord": "D5"
+      }
+    ]
+  },
+  {
+    "id": "open_chord_changes",
+    "title": "Åbne Akkordskift (Em – G – C – D)",
+    "category": "Open Chords",
+    "difficulty": 1,
+    "tuning": "Standard",
+    "startBpm": 60,
+    "targetBpm": 100,
+    "timeSignature": "4/4",
+    "notes": [
+      {
+        "beat": 0.0,
+        "duration": 2.0,
+        "string": 6,
+        "fret": 0,
+        "finger": 2,
+        "label": "Em",
+        "chord": "Em"
+      },
+      {
+        "beat": 2.0,
+        "duration": 2.0,
+        "string": 6,
+        "fret": 3,
+        "finger": 2,
+        "label": "G",
+        "chord": "G"
+      },
+      {
+        "beat": 4.0,
+        "duration": 2.0,
+        "string": 5,
+        "fret": 3,
+        "finger": 3,
+        "label": "C",
+        "chord": "C"
+      },
+      {
+        "beat": 6.0,
+        "duration": 2.0,
+        "string": 4,
+        "fret": 0,
+        "finger": 1,
+        "label": "D",
+        "chord": "D"
+      }
+    ]
+  },
+  {
+    "id": "sixteenth_bursts",
+    "title": "Hastighedsudfordring (16.-dels bursts)",
+    "category": "Speed Drills",
+    "difficulty": 3,
+    "tuning": "Standard",
+    "startBpm": 64,
+    "targetBpm": 116,
+    "timeSignature": "4/4",
+    "notes": [
+      {
+        "beat": 0.0,
+        "duration": 0.25,
+        "string": 5,
+        "fret": 5,
+        "finger": 1
+      },
+      {
+        "beat": 0.25,
+        "duration": 0.25,
+        "string": 5,
+        "fret": 7,
+        "finger": 3
+      },
+      {
+        "beat": 0.5,
+        "duration": 0.25,
+        "string": 5,
+        "fret": 8,
+        "finger": 4
+      },
+      {
+        "beat": 0.75,
+        "duration": 0.25,
+        "string": 5,
+        "fret": 7,
+        "finger": 3
+      },
+      {
+        "beat": 1.0,
+        "duration": 1.0,
+        "string": 5,
+        "fret": 5,
+        "finger": 1
+      },
+      {
+        "beat": 2.0,
+        "duration": 0.25,
+        "string": 4,
+        "fret": 5,
+        "finger": 1
+      },
+      {
+        "beat": 2.25,
+        "duration": 0.25,
+        "string": 4,
+        "fret": 7,
+        "finger": 3
+      },
+      {
+        "beat": 2.5,
+        "duration": 0.25,
+        "string": 4,
+        "fret": 8,
+        "finger": 4
+      },
+      {
+        "beat": 2.75,
+        "duration": 0.25,
+        "string": 4,
+        "fret": 7,
+        "finger": 3
+      },
+      {
+        "beat": 3.0,
+        "duration": 1.0,
+        "string": 4,
+        "fret": 5,
+        "finger": 1
+      },
+      {
+        "beat": 4.0,
+        "duration": 0.25,
+        "string": 5,
+        "fret": 8,
+        "finger": 4
+      },
+      {
+        "beat": 4.25,
+        "duration": 0.25,
+        "string": 5,
+        "fret": 7,
+        "finger": 3
+      },
+      {
+        "beat": 4.5,
+        "duration": 0.25,
+        "string": 5,
+        "fret": 5,
+        "finger": 1
+      },
+      {
+        "beat": 4.75,
+        "duration": 0.25,
+        "string": 6,
+        "fret": 8,
+        "finger": 4
+      },
+      {
+        "beat": 5.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 5,
+        "finger": 1
+      },
+      {
+        "beat": 6.0,
+        "duration": 0.25,
+        "string": 5,
+        "fret": 5,
+        "finger": 1
+      },
+      {
+        "beat": 6.25,
+        "duration": 0.25,
+        "string": 5,
+        "fret": 7,
+        "finger": 3
+      },
+      {
+        "beat": 6.5,
+        "duration": 0.25,
+        "string": 5,
+        "fret": 8,
+        "finger": 4
+      },
+      {
+        "beat": 6.75,
+        "duration": 0.25,
+        "string": 5,
+        "fret": 7,
+        "finger": 3
+      },
+      {
+        "beat": 7.0,
+        "duration": 1.0,
+        "string": 6,
+        "fret": 5,
+        "finger": 1
+      }
+    ]
+  }
+]

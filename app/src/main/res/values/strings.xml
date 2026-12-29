@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Guitar Coach</string>
+    <string name="nav_coach">Coach</string>
+    <string name="nav_practice">Øv</string>
+    <string name="nav_tuner">Tuner</string>
+    <string name="nav_progress">Status</string>
+    <string name="cd_settings">Indstillinger</string>
+    <string name="cd_back">Tilbage</string>
+    <string name="cd_send">Send besked</string>
+    <string name="cd_stop">Stop svar</string>
+    <string name="cd_play_pause">Afspil eller pause</string>
+    <string name="cd_attach_session">Vedhæft seneste session</string>
+    <string name="cd_import">Importér øvelse</string>
+    <string name="cd_loop">Loop svageste takt</string>
+    <string name="cd_tuner_shortcut">Åbn tuner</string>
+
+    <string name="coach_title">Guitar Coach</string>
+    <string name="coach_welcome_title">Klar til dagens pas?</string>
+    <string name="coach_welcome_subtitle">Din lokale coach er klar offline.</string>
+    <string name="coach_recommended_badge">ANBEFALET I DAG</string>
+    <string name="coach_privacy_hint">100 % offline · Lyd forlader aldrig telefonen</string>
+    <string name="coach_composer_hint">Spørg din coach om teknik, riffs eller øvelser…</string>
+    <string name="coach_status_basis">Basis-mode</string>
+    <string name="coach_status_offline">Klar offline</string>
+    <string name="coach_status_loading">Indlæser model…</string>
+
+    <string name="practice_title">Øvelsesstudie</string>
+    <string name="practice_exit">Afslut</string>
+    <string name="practice_completed">Pas fuldført</string>
+    <string name="practice_new_record">Ny rekord!</string>
+    <string name="practice_get_ai_coaching">Få coaching fra AI</string>
+    <string name="practice_again">Øv igen</string>
+
+    <string name="tuner_title">Tuner &amp; Metronom</string>
+    <string name="tuner_tab_tuner">Tuner</string>
+    <string name="tuner_tab_metronome">Metronom</string>
+    <string name="tuner_in_tune">Perfekt stemt</string>
+    <string name="tuner_tune_down">Stem ned ↓</string>
+    <string name="tuner_tune_up">Stem op ↑</string>
+    <string name="tuner_listening">Slå en streng an…</string>
+    <string name="metronome_tap_tempo">Tap tempo</string>
+    <string name="metronome_sound">Lyd</string>
+    <string name="metronome_haptic">Haptik</string>
+
+    <string name="progress_title">Status</string>
+    <string name="progress_empty_chart">Gennemfør mindst 2 øvepas for at se din BPM-kurve.</string>
+
+    <string name="settings_title">Indstillinger</string>
+    <string name="settings_section_model">LOKAL AI-MODEL</string>
+    <string name="settings_section_coach">COACH &amp; SPROG</string>
+    <string name="settings_section_audio">LYD &amp; MIKROFON</string>
+    <string name="settings_section_appearance">UDSEENDE &amp; FEEDBACK</string>
+    <string name="settings_section_advanced">AVANCERET (LLM)</string>
+
+    <string name="permission_mic_title">Mikrofonadgang kræves</string>
+    <string name="permission_mic_body">Giv adgang til mikrofonen for live node- og timingfeedback. Lyden analyseres lokalt og gemmes aldrig.</string>
+    <string name="permission_mic_button">Tillad mikrofon</string>
+
+    <string name="download_channel_name">Model-download</string>
+    <string name="download_notif_title">Henter lokal AI-model</string>
+    <string name="download_notif_cancel">Annuller</string>
+</resources>
