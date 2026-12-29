@@ -1,4 +1,3 @@
-// missing decl
 package com.aiguitarcoach.ui.components
 
 import android.graphics.Paint
@@ -38,6 +37,7 @@ fun TabStripCanvas(
 ) {
     val gColors = GuitarTheme.colors
     val surfaceColor = MaterialTheme.colorScheme.surfaceContainerLow
+    val surfaceContainerHigh = MaterialTheme.colorScheme.surfaceContainerHigh
     val outlineColor = MaterialTheme.colorScheme.outlineVariant
     val labelColor = MaterialTheme.colorScheme.onSurfaceVariant
     val onSurface = MaterialTheme.colorScheme.onSurface
