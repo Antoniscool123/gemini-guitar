@@ -116,7 +116,6 @@ object CoachFallbackEngine {
                 tips += "- Stemmefokus: **${s.pitchNote}**."
             }
         }
-        return tips.joinToString("
-")
+        return tips.joinToString("\n")
     }
 }
