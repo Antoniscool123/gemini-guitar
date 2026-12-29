@@ -13,10 +13,9 @@ permissions:
 env:
   JAVA_VERSION: '17'
   GRADLE_VERSION: '8.10.2'
-  # Tilpas versioner og sti så de matcher app/build.gradle.kts og CMakeLists.txt
   NDK_VERSION: '27.2.12479018'
   CMAKE_VERSION: '3.22.1'
-  LLAMA_CPP_DIR: app/src/main/cpp/llama.cpp
+  LLAMA_CPP_DIR: app/src/main/cpp/third_party/llama.cpp
 
 jobs:
   build:
@@ -53,9 +52,17 @@ jobs:
           path: |
             ${{ env.LLAMA_CPP_DIR }}
             app/.cxx
-          key: llama-native-${{ runner.os }}-${{ env.NDK_VERSION }}-${{ hashFiles('**/CMakeLists.txt', 'gradle/libs.versions.toml') }}
+          key: llama-native-${{ runner.os }}-${{ env.NDK_VERSION }}-${{ hashFiles('app/src/main/cpp/CMakeLists.txt', 'gradle/libs.versions.toml') }}
           restore-keys: |
             llama-native-${{ runner.os }}-${{ env.NDK_VERSION }}-
+
+      - name: Clone llama.cpp if missing
+        run: |
+          if [ ! -f "$LLAMA_CPP_DIR/CMakeLists.txt" ]; then
+            rm -rf "$LLAMA_CPP_DIR" app/.cxx
+            mkdir -p "$(dirname "$LLAMA_CPP_DIR")"
+            git clone --depth 1 https://github.com/ggml-org/llama.cpp.git "$LLAMA_CPP_DIR"
+          fi
 
       - name: Run unit tests
         run: gradle testDebugUnitTest --stacktrace
