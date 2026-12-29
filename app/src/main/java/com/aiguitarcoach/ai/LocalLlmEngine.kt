@@ -143,9 +143,7 @@ class LocalLlmEngine(
                 if (tail.isNotEmpty()) trySend(tail)
             }
             if (err.isNotBlank()) {
-                trySend("
-
-**Fejl:** $err")
+                trySend("\n\n**Fejl:** $err")
             }
             refreshRuntimeStats()
         }
